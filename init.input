@@ -1,4 +1,7 @@
 -- This is a general input file for all jupyter notebooks.
+--
+-- This file is licenced under
+-- [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/).
 
 -- Temporarily do not show the type.
 )set message type off

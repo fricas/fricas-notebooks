@@ -38,6 +38,13 @@ jupyter notebook --generate-config
 ~~~
 
 
+Licence
+-------
+
+The repository as a whole has no licence, because its files may come
+from different authors. Each notebook states its own licence near its
+top; the current notebooks are licenced under
+[CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/).
 
 
 
